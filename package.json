@@ -11,14 +11,36 @@
   },
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     },
     "./models": {
-      "import": "./dist/models/index.js",
-      "require": "./dist/models/index.js",
-      "types": "./dist/models/index.d.ts"
+      "types": "./dist/models/index.d.ts",
+      "default": "./dist/models/index.js"
+    },
+    "./AuthEntity": {
+      "types": "./dist/AuthEntity.d.ts",
+      "default": "./dist/AuthEntity.js"
+    },
+    "./AuthUser": {
+      "types": "./dist/AuthUser.d.ts",
+      "default": "./dist/AuthUser.js"
+    },
+    "./DeviceUpdate": {
+      "types": "./dist/DeviceUpdate.d.ts",
+      "default": "./dist/DeviceUpdate.js"
+    },
+    "./EventsAndDates": {
+      "types": "./dist/EventsAndDates.d.ts",
+      "default": "./dist/EventsAndDates.js"
+    },
+    "./PushEntrances": {
+      "types": "./dist/PushEntrances.d.ts",
+      "default": "./dist/PushEntrances.js"
+    },
+    "./models/Common": {
+      "types": "./dist/models/Common.d.ts",
+      "default": "./dist/models/Common.js"
     },
     "./package.json": "./package.json"
   },
