@@ -29,6 +29,7 @@ export interface StatusTicketItem {
     availableDates: number;
     singleDateUsageLimit: number;
     currentDateUsage: number;
+    access_assignment?: string;
     blocked?: boolean;
     blocked_reason?: string | null;
     blocked_at?: string | null;
