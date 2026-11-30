@@ -23,6 +23,10 @@ export default interface Ticket {
     last_read_datetime: string | Date | null;
     owner: Owner;
     status: TicketStates;
+    blocked?: boolean;
+    blocked_reason?: string | null;
+    blocked_at?: string | null;
+    block_version?: number;
     relations?: TicketRelation[];
     ticketStates?: TicketStatus[];
     currentStatus?: TicketStatus;

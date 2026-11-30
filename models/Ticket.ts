@@ -26,6 +26,10 @@ export default interface Ticket {
   owner: Owner;
   status: TicketStates;
 
+  blocked?: boolean;
+  blocked_reason?: string | null;
+  blocked_at?: string | null;
+  block_version?: number;
   relations?: TicketRelation[];
   ticketStates?: TicketStatus[];
   currentStatus?: TicketStatus;

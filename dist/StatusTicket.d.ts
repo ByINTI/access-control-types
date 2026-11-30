@@ -29,11 +29,16 @@ export interface StatusTicketItem {
     availableDates: number;
     singleDateUsageLimit: number;
     currentDateUsage: number;
+    blocked?: boolean;
+    blocked_reason?: string | null;
+    blocked_at?: string | null;
+    block_version?: number;
     sectorName?: string;
 }
 export interface Response {
     lastId: string;
     ticketsQty: number;
+    blockedQty?: number;
     totalQty: number;
     tickets: {
         [key: string]: StatusTicketItem;
