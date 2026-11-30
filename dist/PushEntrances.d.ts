@@ -1,4 +1,5 @@
 export interface PushEntranceItem {
+    access_assignment?: string;
     access_override?: boolean;
     blocked_at_read?: boolean;
     block_version?: number;

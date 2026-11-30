@@ -10,6 +10,7 @@ o vínculo atual do QR. Na troca de titular, o novo vínculo pode começar na ve
 da data independentemente das utilizações.
 
 Uma leitura válida pode informar o estado observado (`blocked_at_read`),
-a confirmação do operador (`access_override`), a versão e o horário da última
+o vínculo observado (`access_assignment`), a confirmação do operador
+(`access_override`), a versão e o horário da última
 sincronização (`last_sync_at`). Todos esses campos são opcionais. A ausência
 de metadados significa que o leitor não informou esse estado.
